@@ -8,11 +8,11 @@ certifi==2026.11.20
     # via requests
 charset-normalizer==3.5.3
     # via requests
-docutils==0.23
+docutils==0.23.2
     # via readme-renderer
 id==1.6.1
     # via twine
-idna==3.20
+idna==3.22
     # via requests
 jaraco-classes==3.4.0
     # via keyring
@@ -22,7 +22,7 @@ jaraco-functools==4.6.0
     # via keyring
 keyring==25.7.0
     # via twine
-markdown-it-py==4.3.0
+markdown-it-py==4.4.0
     # via rich
 mdurl==0.1.2
     # via markdown-it-py
@@ -32,7 +32,7 @@ more-itertools==11.2.1
     #   jaraco-functools
 nh3==0.3.8
     # via readme-renderer
-packaging==26.3
+packaging==26.4
     # via
     #   setuptools-scm
     #   twine
@@ -57,7 +57,7 @@ setuptools-scm==10.3.4
     # via -r dependencies/direct/metadata-validation.in
 twine==7.0.0
     # via -r dependencies/direct/metadata-validation.in
-urllib3==2.8.0
+urllib3==2.8.1
     # via
     #   id
     #   requests
