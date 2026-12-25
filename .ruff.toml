@@ -83,6 +83,8 @@ ignore = [
   "RUF039",  # unraw-re-pattern  # FIXME
   "RUF043",  # pytest-raises-ambiguous-pattern  # FIXME
   "RUF100",  # Ruff doesn't know about WPS
+  "RUF105",  # noqa-comments  # other linters share `noqa` codes
+  "RUF106",  # rule-codes-in-suppression-comments  # same, for `ruff:ignore`
 ]
 preview = true  # Live dangerously
 select = [
